@@ -45,5 +45,29 @@ GitHub の [Issues](https://github.com/Singuralitylabs/sinlab-study/issues) で�
 
 ### 開発の進め方
 
-- `main` ブランチへの直接コミット・直接 push は禁止です。変更は必ず作業用ブランチ（`feature/...`、`fix/...`、`docs/...`、`refactor/...` など）を切ってから行ってください。
-- `main` への反映は必ずプルリクエスト経由で行い、[プルリクエストテンプレート](https://github.com/Singuralitylabs/sinlab-study/blob/main/.github/pull_request_template.md)に従ってください。
+本リポジトリの開発は、[ポータルサイト開発フロー](https://github.com/Singuralitylabs/portal-site/wiki/%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%AB%E3%82%B5%E3%82%A4%E3%83%88%E9%96%8B%E7%99%BA%E3%83%95%E3%83%AD%E3%83%BC)に準拠します。
+
+```
+Issue作成 → 担当者・レビュワー決定 → （設計レビュー）→ 実装 → 実装レビュー → Approve → マージ
+```
+
+1. **Issue作成** — 誰でもいつでも作成可能。テンプレートに沿ってタイトル・概要・詳細・タスクチェックボックスを記載します。
+2. **担当者・レビュワー決定** — 週1回のチーム開発会議で Issue 内容を確認・明確化し（必要に応じて分割）、スキルセット・作業量・本人希望を考慮して担当者とレビュワーを決定します。
+3. **設計レビュー** — 新機能・機能改善は実装前に設計レビューを実施します。バグ修正・ドキュメント更新は原則不要です。
+4. **実装** — 作業用ブランチを切って実装します。論理的なコミット粒度を保ち、Biome（`bun run check`）でのフォーマット・リントとテスト（`bun run test`）をローカルで通してから push してください。
+5. **プルリクエスト作成** — Base を `main`、Assignee を自身、Reviewers に指定レビュワー＋**GitHub Copilot（必須）**を設定し、[プルリクエストテンプレート](https://github.com/Singuralitylabs/sinlab-study/blob/main/.github/pull_request_template.md)に従って記載します。
+6. **実装レビュー・マージ** — レビュワーは機能要件・コード品質・設計妥当性・パフォーマンスを確認します。マージ前には「全レビュワーから Approve」「GitHub Actions のテスト合格」「コンフリクト解消」「フォーマットチェック合格」を満たすこと。マージはプロジェクトリーダーが実行します。
+
+#### ブランチ命名規則
+
+`<prefix>/<更新内容に沿った名称>` の形式で命名します。
+
+| prefix | 用途 |
+|:--|:--|
+| `feature/` | 新機能 |
+| `bug/` | バグ修正 |
+| `docs/` | ドキュメント更新 |
+| `refactor/` | リファクタリング |
+| `env/` | 環境設定変更 |
+
+> `main` ブランチへの直接コミット・直接 push、および force push は禁止です。`main` への反映は必ずプルリクエスト経由で行ってください。
