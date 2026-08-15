@@ -30,6 +30,7 @@
 - [チーム開発ガイドライン](https://github.com/Singuralitylabs/team-development) - チーム開発の方針
 - [環境構築手順 (README)](https://github.com/Singuralitylabs/sinlab-study/blob/main/README.md) - 開発環境のセットアップ方法・主要スクリプト
 - [テスト方針](https://github.com/Singuralitylabs/sinlab-study/blob/main/docs/testing.md) - テスト戦略とユニットテスト実行方法
+- [本番環境リリース手順](https://github.com/Singuralitylabs/sinlab-study/wiki/%E6%9C%AC%E7%95%AA%E7%92%B0%E5%A2%83%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E6%89%8B%E9%A0%86) - `main` から `release` への反映手順（Step 1〜10）、ロールバック方針、トラブルシューティング
 
 ### 設計資料
 
